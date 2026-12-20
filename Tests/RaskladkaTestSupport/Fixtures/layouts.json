@@ -1,0 +1,2207 @@
+[
+  {
+    "deadKeys" : {
+      "14" : [
+        "option"
+      ],
+      "32" : [
+        "option"
+      ],
+      "34" : [
+        "option"
+      ],
+      "45" : [
+        "option"
+      ],
+      "50" : [
+        "option"
+      ]
+    },
+    "id" : "com.apple.keylayout.ABC",
+    "keys" : {
+      "0" : {
+        "caps" : "A",
+        "option" : "å",
+        "optionShift" : "Å",
+        "plain" : "a",
+        "shift" : "A",
+        "shiftCaps" : "A"
+      },
+      "1" : {
+        "caps" : "S",
+        "option" : "ß",
+        "optionShift" : "Í",
+        "plain" : "s",
+        "shift" : "S",
+        "shiftCaps" : "S"
+      },
+      "2" : {
+        "caps" : "D",
+        "option" : "∂",
+        "optionShift" : "Î",
+        "plain" : "d",
+        "shift" : "D",
+        "shiftCaps" : "D"
+      },
+      "3" : {
+        "caps" : "F",
+        "option" : "ƒ",
+        "optionShift" : "Ï",
+        "plain" : "f",
+        "shift" : "F",
+        "shiftCaps" : "F"
+      },
+      "4" : {
+        "caps" : "H",
+        "option" : "˙",
+        "optionShift" : "Ó",
+        "plain" : "h",
+        "shift" : "H",
+        "shiftCaps" : "H"
+      },
+      "5" : {
+        "caps" : "G",
+        "option" : "©",
+        "optionShift" : "˝",
+        "plain" : "g",
+        "shift" : "G",
+        "shiftCaps" : "G"
+      },
+      "6" : {
+        "caps" : "Z",
+        "option" : "Ω",
+        "optionShift" : "¸",
+        "plain" : "z",
+        "shift" : "Z",
+        "shiftCaps" : "Z"
+      },
+      "7" : {
+        "caps" : "X",
+        "option" : "≈",
+        "optionShift" : "˛",
+        "plain" : "x",
+        "shift" : "X",
+        "shiftCaps" : "X"
+      },
+      "8" : {
+        "caps" : "C",
+        "option" : "ç",
+        "optionShift" : "Ç",
+        "plain" : "c",
+        "shift" : "C",
+        "shiftCaps" : "C"
+      },
+      "9" : {
+        "caps" : "V",
+        "option" : "√",
+        "optionShift" : "◊",
+        "plain" : "v",
+        "shift" : "V",
+        "shiftCaps" : "V"
+      },
+      "10" : {
+        "caps" : "§",
+        "option" : "§",
+        "optionShift" : "±",
+        "plain" : "§",
+        "shift" : "±",
+        "shiftCaps" : "±"
+      },
+      "11" : {
+        "caps" : "B",
+        "option" : "∫",
+        "optionShift" : "ı",
+        "plain" : "b",
+        "shift" : "B",
+        "shiftCaps" : "B"
+      },
+      "12" : {
+        "caps" : "Q",
+        "option" : "œ",
+        "optionShift" : "Œ",
+        "plain" : "q",
+        "shift" : "Q",
+        "shiftCaps" : "Q"
+      },
+      "13" : {
+        "caps" : "W",
+        "option" : "∑",
+        "optionShift" : "„",
+        "plain" : "w",
+        "shift" : "W",
+        "shiftCaps" : "W"
+      },
+      "14" : {
+        "caps" : "E",
+        "optionShift" : "´",
+        "plain" : "e",
+        "shift" : "E",
+        "shiftCaps" : "E"
+      },
+      "15" : {
+        "caps" : "R",
+        "option" : "®",
+        "optionShift" : "‰",
+        "plain" : "r",
+        "shift" : "R",
+        "shiftCaps" : "R"
+      },
+      "16" : {
+        "caps" : "Y",
+        "option" : "¥",
+        "optionShift" : "Á",
+        "plain" : "y",
+        "shift" : "Y",
+        "shiftCaps" : "Y"
+      },
+      "17" : {
+        "caps" : "T",
+        "option" : "†",
+        "optionShift" : "ˇ",
+        "plain" : "t",
+        "shift" : "T",
+        "shiftCaps" : "T"
+      },
+      "18" : {
+        "caps" : "1",
+        "option" : "¡",
+        "optionShift" : "⁄",
+        "plain" : "1",
+        "shift" : "!",
+        "shiftCaps" : "!"
+      },
+      "19" : {
+        "caps" : "2",
+        "option" : "™",
+        "optionShift" : "€",
+        "plain" : "2",
+        "shift" : "@",
+        "shiftCaps" : "@"
+      },
+      "20" : {
+        "caps" : "3",
+        "option" : "£",
+        "optionShift" : "‹",
+        "plain" : "3",
+        "shift" : "#",
+        "shiftCaps" : "#"
+      },
+      "21" : {
+        "caps" : "4",
+        "option" : "¢",
+        "optionShift" : "›",
+        "plain" : "4",
+        "shift" : "$",
+        "shiftCaps" : "$"
+      },
+      "22" : {
+        "caps" : "6",
+        "option" : "§",
+        "optionShift" : "ﬂ",
+        "plain" : "6",
+        "shift" : "^",
+        "shiftCaps" : "^"
+      },
+      "23" : {
+        "caps" : "5",
+        "option" : "∞",
+        "optionShift" : "ﬁ",
+        "plain" : "5",
+        "shift" : "%",
+        "shiftCaps" : "%"
+      },
+      "24" : {
+        "caps" : "=",
+        "option" : "≠",
+        "optionShift" : "±",
+        "plain" : "=",
+        "shift" : "+",
+        "shiftCaps" : "+"
+      },
+      "25" : {
+        "caps" : "9",
+        "option" : "ª",
+        "optionShift" : "·",
+        "plain" : "9",
+        "shift" : "(",
+        "shiftCaps" : "("
+      },
+      "26" : {
+        "caps" : "7",
+        "option" : "¶",
+        "optionShift" : "‡",
+        "plain" : "7",
+        "shift" : "&",
+        "shiftCaps" : "&"
+      },
+      "27" : {
+        "caps" : "-",
+        "option" : "–",
+        "optionShift" : "—",
+        "plain" : "-",
+        "shift" : "_",
+        "shiftCaps" : "_"
+      },
+      "28" : {
+        "caps" : "8",
+        "option" : "•",
+        "optionShift" : "°",
+        "plain" : "8",
+        "shift" : "*",
+        "shiftCaps" : "*"
+      },
+      "29" : {
+        "caps" : "0",
+        "option" : "º",
+        "optionShift" : "‚",
+        "plain" : "0",
+        "shift" : ")",
+        "shiftCaps" : ")"
+      },
+      "30" : {
+        "caps" : "]",
+        "option" : "‘",
+        "optionShift" : "’",
+        "plain" : "]",
+        "shift" : "}",
+        "shiftCaps" : "}"
+      },
+      "31" : {
+        "caps" : "O",
+        "option" : "ø",
+        "optionShift" : "Ø",
+        "plain" : "o",
+        "shift" : "O",
+        "shiftCaps" : "O"
+      },
+      "32" : {
+        "caps" : "U",
+        "optionShift" : "¨",
+        "plain" : "u",
+        "shift" : "U",
+        "shiftCaps" : "U"
+      },
+      "33" : {
+        "caps" : "[",
+        "option" : "“",
+        "optionShift" : "”",
+        "plain" : "[",
+        "shift" : "{",
+        "shiftCaps" : "{"
+      },
+      "34" : {
+        "caps" : "I",
+        "optionShift" : "ˆ",
+        "plain" : "i",
+        "shift" : "I",
+        "shiftCaps" : "I"
+      },
+      "35" : {
+        "caps" : "P",
+        "option" : "π",
+        "optionShift" : "∏",
+        "plain" : "p",
+        "shift" : "P",
+        "shiftCaps" : "P"
+      },
+      "37" : {
+        "caps" : "L",
+        "option" : "¬",
+        "optionShift" : "Ò",
+        "plain" : "l",
+        "shift" : "L",
+        "shiftCaps" : "L"
+      },
+      "38" : {
+        "caps" : "J",
+        "option" : "∆",
+        "optionShift" : "Ô",
+        "plain" : "j",
+        "shift" : "J",
+        "shiftCaps" : "J"
+      },
+      "39" : {
+        "caps" : "'",
+        "option" : "æ",
+        "optionShift" : "Æ",
+        "plain" : "'",
+        "shift" : "\"",
+        "shiftCaps" : "\""
+      },
+      "40" : {
+        "caps" : "K",
+        "option" : "˚",
+        "optionShift" : "",
+        "plain" : "k",
+        "shift" : "K",
+        "shiftCaps" : "K"
+      },
+      "41" : {
+        "caps" : ";",
+        "option" : "…",
+        "optionShift" : "Ú",
+        "plain" : ";",
+        "shift" : ":",
+        "shiftCaps" : ":"
+      },
+      "42" : {
+        "caps" : "\\",
+        "option" : "«",
+        "optionShift" : "»",
+        "plain" : "\\",
+        "shift" : "|",
+        "shiftCaps" : "|"
+      },
+      "43" : {
+        "caps" : ",",
+        "option" : "≤",
+        "optionShift" : "¯",
+        "plain" : ",",
+        "shift" : "<",
+        "shiftCaps" : "<"
+      },
+      "44" : {
+        "caps" : "\/",
+        "option" : "÷",
+        "optionShift" : "¿",
+        "plain" : "\/",
+        "shift" : "?",
+        "shiftCaps" : "?"
+      },
+      "45" : {
+        "caps" : "N",
+        "optionShift" : "˜",
+        "plain" : "n",
+        "shift" : "N",
+        "shiftCaps" : "N"
+      },
+      "46" : {
+        "caps" : "M",
+        "option" : "µ",
+        "optionShift" : "Â",
+        "plain" : "m",
+        "shift" : "M",
+        "shiftCaps" : "M"
+      },
+      "47" : {
+        "caps" : ".",
+        "option" : "≥",
+        "optionShift" : "˘",
+        "plain" : ".",
+        "shift" : ">",
+        "shiftCaps" : ">"
+      },
+      "50" : {
+        "caps" : "`",
+        "optionShift" : "`",
+        "plain" : "`",
+        "shift" : "~",
+        "shiftCaps" : "~"
+      }
+    },
+    "languages" : [
+      "en",
+      "af",
+      "asa",
+      "bem",
+      "bez",
+      "ca",
+      "ceb",
+      "cgg",
+      "co",
+      "da",
+      "dav",
+      "de",
+      "es",
+      "eu",
+      "fil",
+      "fr",
+      "fur",
+      "ga",
+      "gd",
+      "gl",
+      "gsw",
+      "guz",
+      "gv",
+      "hi_Latn",
+      "ht",
+      "ia",
+      "id",
+      "ie",
+      "io",
+      "isc",
+      "it",
+      "jbo",
+      "jmc",
+      "jv",
+      "kaj",
+      "kde",
+      "kea",
+      "kl",
+      "kln",
+      "ksb",
+      "kw",
+      "lb",
+      "lij",
+      "lmo",
+      "luo",
+      "luy",
+      "mfe",
+      "mgh",
+      "ms",
+      "nb",
+      "nd",
+      "nds",
+      "nl",
+      "nn",
+      "no",
+      "nr",
+      "nyn",
+      "oc",
+      "om",
+      "pms",
+      "pqm",
+      "pt",
+      "rej",
+      "rm",
+      "rn",
+      "rof",
+      "rw",
+      "rwk",
+      "saq",
+      "sbp",
+      "sc",
+      "seh",
+      "sg",
+      "shp",
+      "sn",
+      "so",
+      "sq",
+      "ss",
+      "st",
+      "su",
+      "su_Latn",
+      "sv",
+      "sw",
+      "teo",
+      "tn",
+      "tok",
+      "trv",
+      "ts",
+      "vec",
+      "vmw",
+      "vun",
+      "wa",
+      "xh",
+      "xog",
+      "za",
+      "zu"
+    ],
+    "name" : "ABC"
+  },
+  {
+    "deadKeys" : {
+
+    },
+    "id" : "com.apple.keylayout.RussianWin",
+    "keys" : {
+      "0" : {
+        "caps" : "Ф",
+        "option" : "d",
+        "optionShift" : "d",
+        "plain" : "ф",
+        "shift" : "Ф",
+        "shiftCaps" : "Ф"
+      },
+      "1" : {
+        "caps" : "Ы",
+        "option" : "z",
+        "optionShift" : "Z",
+        "plain" : "ы",
+        "shift" : "Ы",
+        "shiftCaps" : "Ы"
+      },
+      "2" : {
+        "caps" : "В",
+        "option" : "ћ",
+        "optionShift" : "Ћ",
+        "plain" : "в",
+        "shift" : "В",
+        "shiftCaps" : "В"
+      },
+      "3" : {
+        "caps" : "А",
+        "option" : "÷",
+        "optionShift" : "±",
+        "plain" : "а",
+        "shift" : "А",
+        "shiftCaps" : "А"
+      },
+      "4" : {
+        "caps" : "Р",
+        "option" : "•",
+        "optionShift" : "∞",
+        "plain" : "р",
+        "shift" : "Р",
+        "shiftCaps" : "Р"
+      },
+      "5" : {
+        "caps" : "П",
+        "option" : "…",
+        "optionShift" : "√",
+        "plain" : "п",
+        "shift" : "П",
+        "shiftCaps" : "П"
+      },
+      "6" : {
+        "caps" : "Я",
+        "option" : "ђ",
+        "optionShift" : "Ђ",
+        "plain" : "я",
+        "shift" : "Я",
+        "shiftCaps" : "Я"
+      },
+      "7" : {
+        "caps" : "Ч",
+        "option" : "x",
+        "optionShift" : "X",
+        "plain" : "ч",
+        "shift" : "Ч",
+        "shiftCaps" : "Ч"
+      },
+      "8" : {
+        "caps" : "С",
+        "option" : "c",
+        "optionShift" : "C",
+        "plain" : "с",
+        "shift" : "С",
+        "shiftCaps" : "С"
+      },
+      "9" : {
+        "caps" : "М",
+        "option" : "v",
+        "optionShift" : "V",
+        "plain" : "м",
+        "shift" : "М",
+        "shiftCaps" : "М"
+      },
+      "10" : {
+        "caps" : "Ё",
+        "option" : "§",
+        "optionShift" : "±",
+        "plain" : "ё",
+        "shift" : "Ё",
+        "shiftCaps" : "Ё"
+      },
+      "11" : {
+        "caps" : "И",
+        "option" : "і",
+        "optionShift" : "І",
+        "plain" : "и",
+        "shift" : "И",
+        "shiftCaps" : "И"
+      },
+      "12" : {
+        "caps" : "Й",
+        "option" : "ј",
+        "optionShift" : "Ј",
+        "plain" : "й",
+        "shift" : "Й",
+        "shiftCaps" : "Й"
+      },
+      "13" : {
+        "caps" : "Ц",
+        "option" : "џ",
+        "optionShift" : "Џ",
+        "plain" : "ц",
+        "shift" : "Ц",
+        "shiftCaps" : "Ц"
+      },
+      "14" : {
+        "caps" : "У",
+        "option" : "ў",
+        "optionShift" : "Ў",
+        "plain" : "у",
+        "shift" : "У",
+        "shiftCaps" : "У"
+      },
+      "15" : {
+        "caps" : "К",
+        "option" : "ќ",
+        "optionShift" : "Ќ",
+        "plain" : "к",
+        "shift" : "К",
+        "shiftCaps" : "К"
+      },
+      "16" : {
+        "caps" : "Н",
+        "option" : "њ",
+        "optionShift" : "Њ",
+        "plain" : "н",
+        "shift" : "Н",
+        "shiftCaps" : "Н"
+      },
+      "17" : {
+        "caps" : "Е",
+        "option" : "†",
+        "optionShift" : "†",
+        "plain" : "е",
+        "shift" : "Е",
+        "shiftCaps" : "Е"
+      },
+      "18" : {
+        "caps" : "1",
+        "option" : "!",
+        "optionShift" : "™",
+        "plain" : "1",
+        "shift" : "!",
+        "shiftCaps" : "!"
+      },
+      "19" : {
+        "caps" : "2",
+        "option" : "@",
+        "optionShift" : "§",
+        "plain" : "2",
+        "shift" : "\"",
+        "shiftCaps" : "\""
+      },
+      "20" : {
+        "caps" : "3",
+        "option" : "#",
+        "optionShift" : "£",
+        "plain" : "3",
+        "shift" : "№",
+        "shiftCaps" : "№"
+      },
+      "21" : {
+        "caps" : "4",
+        "option" : "$",
+        "optionShift" : "€",
+        "plain" : "4",
+        "shift" : ";",
+        "shiftCaps" : ";"
+      },
+      "22" : {
+        "caps" : "6",
+        "option" : "^",
+        "optionShift" : "¬",
+        "plain" : "6",
+        "shift" : ":",
+        "shiftCaps" : ":"
+      },
+      "23" : {
+        "caps" : "5",
+        "option" : "©",
+        "optionShift" : "®",
+        "plain" : "5",
+        "shift" : "%",
+        "shiftCaps" : "%"
+      },
+      "24" : {
+        "caps" : "=",
+        "option" : "≠",
+        "optionShift" : "≈",
+        "plain" : "=",
+        "shift" : "+",
+        "shiftCaps" : "+"
+      },
+      "25" : {
+        "caps" : "9",
+        "option" : "(",
+        "optionShift" : "{",
+        "plain" : "9",
+        "shift" : "(",
+        "shiftCaps" : "("
+      },
+      "26" : {
+        "caps" : "7",
+        "option" : "&",
+        "optionShift" : "¶",
+        "plain" : "7",
+        "shift" : "?",
+        "shiftCaps" : "?"
+      },
+      "27" : {
+        "caps" : "-",
+        "option" : "–",
+        "optionShift" : "—",
+        "plain" : "-",
+        "shift" : "_",
+        "shiftCaps" : "_"
+      },
+      "28" : {
+        "caps" : "8",
+        "option" : "₽",
+        "optionShift" : "°",
+        "plain" : "8",
+        "shift" : "*",
+        "shiftCaps" : "*"
+      },
+      "29" : {
+        "caps" : "0",
+        "option" : ")",
+        "optionShift" : "}",
+        "plain" : "0",
+        "shift" : ")",
+        "shiftCaps" : ")"
+      },
+      "30" : {
+        "caps" : "Ъ",
+        "option" : "«",
+        "optionShift" : "»",
+        "plain" : "ъ",
+        "shift" : "Ъ",
+        "shiftCaps" : "Ъ"
+      },
+      "31" : {
+        "caps" : "Щ",
+        "option" : "'",
+        "optionShift" : "„",
+        "plain" : "щ",
+        "shift" : "Щ",
+        "shiftCaps" : "Щ"
+      },
+      "32" : {
+        "caps" : "Г",
+        "option" : "ѓ",
+        "optionShift" : "Ѓ",
+        "plain" : "г",
+        "shift" : "Г",
+        "shiftCaps" : "Г"
+      },
+      "33" : {
+        "caps" : "Х",
+        "option" : "“",
+        "optionShift" : "”",
+        "plain" : "х",
+        "shift" : "Х",
+        "shiftCaps" : "Х"
+      },
+      "34" : {
+        "caps" : "Ш",
+        "option" : "ѕ",
+        "optionShift" : "Ѕ",
+        "plain" : "ш",
+        "shift" : "Ш",
+        "shiftCaps" : "Ш"
+      },
+      "35" : {
+        "caps" : "З",
+        "option" : "‘",
+        "optionShift" : "’",
+        "plain" : "з",
+        "shift" : "З",
+        "shiftCaps" : "З"
+      },
+      "37" : {
+        "caps" : "Д",
+        "option" : "l",
+        "optionShift" : "L",
+        "plain" : "д",
+        "shift" : "Д",
+        "shiftCaps" : "Д"
+      },
+      "38" : {
+        "caps" : "О",
+        "option" : "∆",
+        "optionShift" : "µ",
+        "plain" : "о",
+        "shift" : "О",
+        "shiftCaps" : "О"
+      },
+      "39" : {
+        "caps" : "Э",
+        "option" : "є",
+        "optionShift" : "Є",
+        "plain" : "э",
+        "shift" : "Э",
+        "shiftCaps" : "Э"
+      },
+      "40" : {
+        "caps" : "Л",
+        "option" : "љ",
+        "optionShift" : "Љ",
+        "plain" : "л",
+        "shift" : "Л",
+        "shiftCaps" : "Л"
+      },
+      "41" : {
+        "caps" : "Ж",
+        "option" : "«",
+        "optionShift" : "»",
+        "plain" : "ж",
+        "shift" : "Ж",
+        "shiftCaps" : "Ж"
+      },
+      "42" : {
+        "caps" : "\\",
+        "option" : "\\",
+        "optionShift" : "|",
+        "plain" : "\\",
+        "shift" : "\/",
+        "shiftCaps" : "\/"
+      },
+      "43" : {
+        "caps" : "Б",
+        "option" : "≤",
+        "optionShift" : "<",
+        "plain" : "б",
+        "shift" : "Б",
+        "shiftCaps" : "Б"
+      },
+      "44" : {
+        "caps" : ".",
+        "option" : "ї",
+        "optionShift" : "Ї",
+        "plain" : ".",
+        "shift" : ",",
+        "shiftCaps" : ","
+      },
+      "45" : {
+        "caps" : "Т",
+        "option" : "ƒ",
+        "optionShift" : "ƒ",
+        "plain" : "т",
+        "shift" : "Т",
+        "shiftCaps" : "Т"
+      },
+      "46" : {
+        "caps" : "Ь",
+        "option" : "m",
+        "optionShift" : "M",
+        "plain" : "ь",
+        "shift" : "Ь",
+        "shiftCaps" : "Ь"
+      },
+      "47" : {
+        "caps" : "Ю",
+        "option" : "≥",
+        "optionShift" : ">",
+        "plain" : "ю",
+        "shift" : "Ю",
+        "shiftCaps" : "Ю"
+      },
+      "50" : {
+        "caps" : "Ë",
+        "option" : "[",
+        "optionShift" : "]",
+        "plain" : "ё",
+        "shift" : "Ë",
+        "shiftCaps" : "Ë"
+      }
+    },
+    "languages" : [
+      "ru",
+      "be",
+      "bg",
+      "bs_Cyrl",
+      "mk",
+      "myv",
+      "sr",
+      "sr_Cyrl"
+    ],
+    "name" : "Russian – PC"
+  },
+  {
+    "deadKeys" : {
+
+    },
+    "id" : "com.apple.keylayout.Russian-Phonetic",
+    "keys" : {
+      "0" : {
+        "caps" : "А",
+        "option" : "ї",
+        "optionShift" : "Ї",
+        "plain" : "а",
+        "shift" : "А",
+        "shiftCaps" : "А"
+      },
+      "1" : {
+        "caps" : "С",
+        "option" : "ѕ",
+        "optionShift" : "Ѕ",
+        "plain" : "с",
+        "shift" : "С",
+        "shiftCaps" : "С"
+      },
+      "2" : {
+        "caps" : "Д",
+        "option" : "ђ",
+        "optionShift" : "Ђ",
+        "plain" : "д",
+        "shift" : "Д",
+        "shiftCaps" : "Д"
+      },
+      "3" : {
+        "caps" : "Ф",
+        "option" : "ƒ",
+        "optionShift" : "∆",
+        "plain" : "ф",
+        "shift" : "Ф",
+        "shiftCaps" : "Ф"
+      },
+      "4" : {
+        "caps" : "Ч",
+        "option" : "ґ",
+        "optionShift" : "Ґ",
+        "plain" : "ч",
+        "shift" : "Ч",
+        "shiftCaps" : "Ч"
+      },
+      "5" : {
+        "caps" : "Г",
+        "option" : "ѓ",
+        "optionShift" : "Ѓ",
+        "plain" : "г",
+        "shift" : "Г",
+        "shiftCaps" : "Г"
+      },
+      "6" : {
+        "caps" : "З",
+        "option" : "џ",
+        "optionShift" : "Џ",
+        "plain" : "з",
+        "shift" : "З",
+        "shiftCaps" : "З"
+      },
+      "7" : {
+        "caps" : "Х",
+        "option" : "≈",
+        "plain" : "х",
+        "shift" : "Х",
+        "shiftCaps" : "Х"
+      },
+      "8" : {
+        "caps" : "Ц",
+        "option" : "©",
+        "optionShift" : "©",
+        "plain" : "ц",
+        "shift" : "Ц",
+        "shiftCaps" : "Ц"
+      },
+      "9" : {
+        "caps" : "В",
+        "option" : "√",
+        "optionShift" : "†",
+        "plain" : "в",
+        "shift" : "В",
+        "shiftCaps" : "В"
+      },
+      "10" : {
+        "caps" : "<",
+        "plain" : ">",
+        "shift" : "<",
+        "shiftCaps" : "<"
+      },
+      "11" : {
+        "caps" : "Б",
+        "option" : "№",
+        "optionShift" : "№",
+        "plain" : "б",
+        "shift" : "Б",
+        "shiftCaps" : "Б"
+      },
+      "12" : {
+        "caps" : "Я",
+        "option" : "¬",
+        "optionShift" : "±",
+        "plain" : "я",
+        "shift" : "Я",
+        "shiftCaps" : "Я"
+      },
+      "13" : {
+        "caps" : "Ш",
+        "option" : "щ",
+        "optionShift" : "Щ",
+        "plain" : "ш",
+        "shift" : "Ш",
+        "shiftCaps" : "Ш"
+      },
+      "14" : {
+        "caps" : "Е",
+        "option" : "ё",
+        "optionShift" : "Ё",
+        "plain" : "е",
+        "shift" : "Е",
+        "shiftCaps" : "Е"
+      },
+      "15" : {
+        "caps" : "Р",
+        "option" : "₽",
+        "optionShift" : "®",
+        "plain" : "р",
+        "shift" : "Р",
+        "shiftCaps" : "Р"
+      },
+      "16" : {
+        "caps" : "Ы",
+        "option" : "™",
+        "optionShift" : "™",
+        "plain" : "ы",
+        "shift" : "Ы",
+        "shiftCaps" : "Ы"
+      },
+      "17" : {
+        "caps" : "Т",
+        "option" : "ћ",
+        "optionShift" : "Ћ",
+        "plain" : "т",
+        "shift" : "Т",
+        "shiftCaps" : "Т"
+      },
+      "18" : {
+        "caps" : "!",
+        "option" : "ї",
+        "optionShift" : "Ї",
+        "plain" : "1",
+        "shift" : "!",
+        "shiftCaps" : "!"
+      },
+      "19" : {
+        "caps" : "@",
+        "option" : "ё",
+        "optionShift" : "Ё",
+        "plain" : "2",
+        "shift" : "@",
+        "shiftCaps" : "@"
+      },
+      "20" : {
+        "caps" : "#",
+        "option" : "є",
+        "optionShift" : "Є",
+        "plain" : "3",
+        "shift" : "#",
+        "shiftCaps" : "#"
+      },
+      "21" : {
+        "caps" : "$",
+        "option" : "ґ",
+        "optionShift" : "Ґ",
+        "plain" : "4",
+        "shift" : "$",
+        "shiftCaps" : "$"
+      },
+      "22" : {
+        "caps" : "^",
+        "option" : "§",
+        "optionShift" : "&",
+        "plain" : "6",
+        "shift" : "^",
+        "shiftCaps" : "^"
+      },
+      "23" : {
+        "caps" : "%",
+        "option" : "∞",
+        "optionShift" : "™",
+        "plain" : "5",
+        "shift" : "%",
+        "shiftCaps" : "%"
+      },
+      "24" : {
+        "caps" : "Ъ",
+        "option" : "=",
+        "optionShift" : "+",
+        "plain" : "ъ",
+        "shift" : "Ъ",
+        "shiftCaps" : "Ъ"
+      },
+      "25" : {
+        "caps" : "(",
+        "option" : "[",
+        "optionShift" : "{",
+        "plain" : "9",
+        "shift" : "(",
+        "shiftCaps" : "("
+      },
+      "26" : {
+        "caps" : "&",
+        "option" : "¶",
+        "optionShift" : "№",
+        "plain" : "7",
+        "shift" : "&",
+        "shiftCaps" : "&"
+      },
+      "27" : {
+        "caps" : "Ь",
+        "option" : "-",
+        "optionShift" : "—",
+        "plain" : "ь",
+        "shift" : "Ь",
+        "shiftCaps" : "Ь"
+      },
+      "28" : {
+        "caps" : "*",
+        "option" : "•",
+        "optionShift" : "°",
+        "plain" : "8",
+        "shift" : "*",
+        "shiftCaps" : "*"
+      },
+      "29" : {
+        "caps" : ")",
+        "option" : "]",
+        "optionShift" : "}",
+        "plain" : "0",
+        "shift" : ")",
+        "shiftCaps" : ")"
+      },
+      "30" : {
+        "caps" : "Ж",
+        "option" : "џ",
+        "optionShift" : "Џ",
+        "plain" : "ж",
+        "shift" : "Ж",
+        "shiftCaps" : "Ж"
+      },
+      "31" : {
+        "caps" : "О",
+        "option" : "«",
+        "optionShift" : "‘",
+        "plain" : "о",
+        "shift" : "О",
+        "shiftCaps" : "О"
+      },
+      "32" : {
+        "caps" : "У",
+        "option" : "ў",
+        "optionShift" : "Ў",
+        "plain" : "у",
+        "shift" : "У",
+        "shiftCaps" : "У"
+      },
+      "33" : {
+        "caps" : "Ю",
+        "option" : "“",
+        "optionShift" : "”",
+        "plain" : "ю",
+        "shift" : "Ю",
+        "shiftCaps" : "Ю"
+      },
+      "34" : {
+        "caps" : "И",
+        "option" : "і",
+        "optionShift" : "І",
+        "plain" : "и",
+        "shift" : "И",
+        "shiftCaps" : "И"
+      },
+      "35" : {
+        "caps" : "П",
+        "option" : "»",
+        "optionShift" : "’",
+        "plain" : "п",
+        "shift" : "П",
+        "shiftCaps" : "П"
+      },
+      "37" : {
+        "caps" : "Л",
+        "option" : "љ",
+        "optionShift" : "Љ",
+        "plain" : "л",
+        "shift" : "Л",
+        "shiftCaps" : "Л"
+      },
+      "38" : {
+        "caps" : "Й",
+        "option" : "ј",
+        "optionShift" : "Ј",
+        "plain" : "й",
+        "shift" : "Й",
+        "shiftCaps" : "Й"
+      },
+      "39" : {
+        "caps" : "\"",
+        "option" : "’",
+        "optionShift" : "`",
+        "plain" : "'",
+        "shift" : "\"",
+        "shiftCaps" : "\""
+      },
+      "40" : {
+        "caps" : "К",
+        "option" : "ќ",
+        "optionShift" : "Ќ",
+        "plain" : "к",
+        "shift" : "К",
+        "shiftCaps" : "К"
+      },
+      "41" : {
+        "caps" : ":",
+        "option" : "„",
+        "optionShift" : "’",
+        "plain" : ";",
+        "shift" : ":",
+        "shiftCaps" : ":"
+      },
+      "42" : {
+        "caps" : "Э",
+        "option" : "є",
+        "optionShift" : "Є",
+        "plain" : "э",
+        "shift" : "Э",
+        "shiftCaps" : "Э"
+      },
+      "43" : {
+        "caps" : "<",
+        "option" : "≤",
+        "optionShift" : "÷",
+        "plain" : ",",
+        "shift" : "<",
+        "shiftCaps" : "<"
+      },
+      "44" : {
+        "caps" : "?",
+        "option" : "÷",
+        "optionShift" : "\\",
+        "plain" : "\/",
+        "shift" : "?",
+        "shiftCaps" : "?"
+      },
+      "45" : {
+        "caps" : "Н",
+        "option" : "њ",
+        "optionShift" : "Њ",
+        "plain" : "н",
+        "shift" : "Н",
+        "shiftCaps" : "Н"
+      },
+      "46" : {
+        "caps" : "М",
+        "option" : "µ",
+        "optionShift" : "µ",
+        "plain" : "м",
+        "shift" : "М",
+        "shiftCaps" : "М"
+      },
+      "47" : {
+        "caps" : ">",
+        "option" : "≥",
+        "optionShift" : "…",
+        "plain" : ".",
+        "shift" : ">",
+        "shiftCaps" : ">"
+      },
+      "50" : {
+        "caps" : "Щ",
+        "option" : "†",
+        "optionShift" : "`",
+        "plain" : "щ",
+        "shift" : "Щ",
+        "shiftCaps" : "Щ"
+      }
+    },
+    "languages" : [
+      "ru",
+      "be",
+      "bg",
+      "bs_Cyrl",
+      "mk",
+      "myv",
+      "sr",
+      "sr_Cyrl"
+    ],
+    "name" : "Russian – QWERTY"
+  },
+  {
+    "deadKeys" : {
+
+    },
+    "id" : "com.apple.keylayout.Russian",
+    "keys" : {
+      "0" : {
+        "caps" : "Ф",
+        "option" : "ƒ",
+        "optionShift" : "ƒ",
+        "plain" : "ф",
+        "shift" : "Ф",
+        "shiftCaps" : "Ф"
+      },
+      "1" : {
+        "caps" : "Ы",
+        "option" : "ы",
+        "optionShift" : "Ы",
+        "plain" : "ы",
+        "shift" : "Ы",
+        "shiftCaps" : "Ы"
+      },
+      "2" : {
+        "caps" : "В",
+        "option" : "ћ",
+        "optionShift" : "Ћ",
+        "plain" : "в",
+        "shift" : "В",
+        "shiftCaps" : "В"
+      },
+      "3" : {
+        "caps" : "А",
+        "option" : "÷",
+        "optionShift" : "÷",
+        "plain" : "а",
+        "shift" : "А",
+        "shiftCaps" : "А"
+      },
+      "4" : {
+        "caps" : "Р",
+        "option" : "₽",
+        "optionShift" : "₽",
+        "plain" : "р",
+        "shift" : "Р",
+        "shiftCaps" : "Р"
+      },
+      "5" : {
+        "caps" : "П",
+        "option" : "©",
+        "optionShift" : "©",
+        "plain" : "п",
+        "shift" : "П",
+        "shiftCaps" : "П"
+      },
+      "6" : {
+        "caps" : "Я",
+        "option" : "ђ",
+        "optionShift" : "Ђ",
+        "plain" : "я",
+        "shift" : "Я",
+        "shiftCaps" : "Я"
+      },
+      "7" : {
+        "caps" : "Ч",
+        "option" : "≈",
+        "optionShift" : "≈",
+        "plain" : "ч",
+        "shift" : "Ч",
+        "shiftCaps" : "Ч"
+      },
+      "8" : {
+        "caps" : "С",
+        "option" : "≠",
+        "optionShift" : "≠",
+        "plain" : "с",
+        "shift" : "С",
+        "shiftCaps" : "С"
+      },
+      "9" : {
+        "caps" : "М",
+        "option" : "µ",
+        "optionShift" : "µ",
+        "plain" : "м",
+        "shift" : "М",
+        "shiftCaps" : "М"
+      },
+      "10" : {
+        "caps" : ">",
+        "option" : "§",
+        "optionShift" : "±",
+        "plain" : ">",
+        "shift" : "<",
+        "shiftCaps" : "<"
+      },
+      "11" : {
+        "caps" : "И",
+        "option" : "и",
+        "optionShift" : "И",
+        "plain" : "и",
+        "shift" : "И",
+        "shiftCaps" : "И"
+      },
+      "12" : {
+        "caps" : "Й",
+        "option" : "ј",
+        "optionShift" : "Ј",
+        "plain" : "й",
+        "shift" : "Й",
+        "shiftCaps" : "Й"
+      },
+      "13" : {
+        "caps" : "Ц",
+        "option" : "џ",
+        "optionShift" : "Џ",
+        "plain" : "ц",
+        "shift" : "Ц",
+        "shiftCaps" : "Ц"
+      },
+      "14" : {
+        "caps" : "У",
+        "option" : "ќ",
+        "optionShift" : "Ќ",
+        "plain" : "у",
+        "shift" : "У",
+        "shiftCaps" : "У"
+      },
+      "15" : {
+        "caps" : "К",
+        "option" : "®",
+        "optionShift" : "®",
+        "plain" : "к",
+        "shift" : "К",
+        "shiftCaps" : "К"
+      },
+      "16" : {
+        "caps" : "Н",
+        "option" : "њ",
+        "optionShift" : "Њ",
+        "plain" : "н",
+        "shift" : "Н",
+        "shiftCaps" : "Н"
+      },
+      "17" : {
+        "caps" : "Е",
+        "option" : "†",
+        "optionShift" : "†",
+        "plain" : "е",
+        "shift" : "Е",
+        "shiftCaps" : "Е"
+      },
+      "18" : {
+        "caps" : "1",
+        "option" : "!",
+        "optionShift" : "|",
+        "plain" : "1",
+        "shift" : "!",
+        "shiftCaps" : "!"
+      },
+      "19" : {
+        "caps" : "2",
+        "option" : "@",
+        "optionShift" : "\"",
+        "plain" : "2",
+        "shift" : "\"",
+        "shiftCaps" : "\""
+      },
+      "20" : {
+        "caps" : "3",
+        "option" : "#",
+        "optionShift" : "£",
+        "plain" : "3",
+        "shift" : "№",
+        "shiftCaps" : "№"
+      },
+      "21" : {
+        "caps" : "4",
+        "option" : "$",
+        "optionShift" : "€",
+        "plain" : "4",
+        "shift" : "%",
+        "shiftCaps" : "%"
+      },
+      "22" : {
+        "caps" : "6",
+        "option" : "^",
+        "optionShift" : "¬",
+        "plain" : "6",
+        "shift" : ",",
+        "shiftCaps" : ","
+      },
+      "23" : {
+        "caps" : "5",
+        "option" : "%",
+        "optionShift" : "∞",
+        "plain" : "5",
+        "shift" : ":",
+        "shiftCaps" : ":"
+      },
+      "24" : {
+        "caps" : "=",
+        "option" : "»",
+        "optionShift" : "«",
+        "plain" : "=",
+        "shift" : "+",
+        "shiftCaps" : "+"
+      },
+      "25" : {
+        "caps" : "9",
+        "option" : "{",
+        "optionShift" : "'",
+        "plain" : "9",
+        "shift" : "(",
+        "shiftCaps" : "("
+      },
+      "26" : {
+        "caps" : "7",
+        "option" : "&",
+        "optionShift" : "¶",
+        "plain" : "7",
+        "shift" : ".",
+        "shiftCaps" : "."
+      },
+      "27" : {
+        "caps" : "-",
+        "option" : "–",
+        "optionShift" : "—",
+        "plain" : "-",
+        "shift" : "_",
+        "shiftCaps" : "_"
+      },
+      "28" : {
+        "caps" : "8",
+        "option" : "*",
+        "optionShift" : "√",
+        "plain" : "8",
+        "shift" : ";",
+        "shiftCaps" : ";"
+      },
+      "29" : {
+        "caps" : "0",
+        "option" : "}",
+        "optionShift" : "`",
+        "plain" : "0",
+        "shift" : ")",
+        "shiftCaps" : ")"
+      },
+      "30" : {
+        "caps" : "Ъ",
+        "option" : "ъ",
+        "optionShift" : "Ъ",
+        "plain" : "ъ",
+        "shift" : "Ъ",
+        "shiftCaps" : "Ъ"
+      },
+      "31" : {
+        "caps" : "Щ",
+        "option" : "ў",
+        "optionShift" : "Ў",
+        "plain" : "щ",
+        "shift" : "Щ",
+        "shiftCaps" : "Щ"
+      },
+      "32" : {
+        "caps" : "Г",
+        "option" : "ѓ",
+        "optionShift" : "Ѓ",
+        "plain" : "г",
+        "shift" : "Г",
+        "shiftCaps" : "Г"
+      },
+      "33" : {
+        "caps" : "Х",
+        "option" : "“",
+        "optionShift" : "”",
+        "plain" : "х",
+        "shift" : "Х",
+        "shiftCaps" : "Х"
+      },
+      "34" : {
+        "caps" : "Ш",
+        "option" : "ѕ",
+        "optionShift" : "Ѕ",
+        "plain" : "ш",
+        "shift" : "Ш",
+        "shiftCaps" : "Ш"
+      },
+      "35" : {
+        "caps" : "З",
+        "option" : "‘",
+        "optionShift" : "’",
+        "plain" : "з",
+        "shift" : "З",
+        "shiftCaps" : "З"
+      },
+      "37" : {
+        "caps" : "Д",
+        "option" : "∆",
+        "optionShift" : "∆",
+        "plain" : "д",
+        "shift" : "Д",
+        "shiftCaps" : "Д"
+      },
+      "38" : {
+        "caps" : "О",
+        "option" : "°",
+        "optionShift" : "•",
+        "plain" : "о",
+        "shift" : "О",
+        "shiftCaps" : "О"
+      },
+      "39" : {
+        "caps" : "Э",
+        "option" : "э",
+        "optionShift" : "Э",
+        "plain" : "э",
+        "shift" : "Э",
+        "shiftCaps" : "Э"
+      },
+      "40" : {
+        "caps" : "Л",
+        "option" : "љ",
+        "optionShift" : "Љ",
+        "plain" : "л",
+        "shift" : "Л",
+        "shiftCaps" : "Л"
+      },
+      "41" : {
+        "caps" : "Ж",
+        "option" : "…",
+        "optionShift" : "…",
+        "plain" : "ж",
+        "shift" : "Ж",
+        "shiftCaps" : "Ж"
+      },
+      "42" : {
+        "caps" : "Ё",
+        "option" : "ё",
+        "optionShift" : "Ё",
+        "plain" : "ё",
+        "shift" : "Ё",
+        "shiftCaps" : "Ё"
+      },
+      "43" : {
+        "caps" : "Б",
+        "option" : "≤",
+        "optionShift" : "<",
+        "plain" : "б",
+        "shift" : "Б",
+        "shiftCaps" : "Б"
+      },
+      "44" : {
+        "caps" : "\/",
+        "option" : "“",
+        "optionShift" : "„",
+        "plain" : "\/",
+        "shift" : "?",
+        "shiftCaps" : "?"
+      },
+      "45" : {
+        "caps" : "Т",
+        "option" : "™",
+        "optionShift" : "™",
+        "plain" : "т",
+        "shift" : "Т",
+        "shiftCaps" : "Т"
+      },
+      "46" : {
+        "caps" : "Ь",
+        "option" : "~",
+        "optionShift" : "~",
+        "plain" : "ь",
+        "shift" : "Ь",
+        "shiftCaps" : "Ь"
+      },
+      "47" : {
+        "caps" : "Ю",
+        "option" : "≥",
+        "optionShift" : ">",
+        "plain" : "ю",
+        "shift" : "Ю",
+        "shiftCaps" : "Ю"
+      },
+      "50" : {
+        "caps" : "]",
+        "option" : "]",
+        "optionShift" : "[",
+        "plain" : "]",
+        "shift" : "[",
+        "shiftCaps" : "["
+      }
+    },
+    "languages" : [
+      "ru",
+      "bg",
+      "bs_Cyrl",
+      "mk",
+      "myv",
+      "sr",
+      "sr_Cyrl"
+    ],
+    "name" : "Russian"
+  },
+  {
+    "deadKeys" : {
+      "14" : [
+        "option"
+      ],
+      "32" : [
+        "option"
+      ],
+      "34" : [
+        "option"
+      ],
+      "45" : [
+        "option"
+      ],
+      "50" : [
+        "option"
+      ]
+    },
+    "id" : "com.apple.keylayout.US",
+    "keys" : {
+      "0" : {
+        "caps" : "A",
+        "option" : "å",
+        "optionShift" : "Å",
+        "plain" : "a",
+        "shift" : "A",
+        "shiftCaps" : "A"
+      },
+      "1" : {
+        "caps" : "S",
+        "option" : "ß",
+        "optionShift" : "Í",
+        "plain" : "s",
+        "shift" : "S",
+        "shiftCaps" : "S"
+      },
+      "2" : {
+        "caps" : "D",
+        "option" : "∂",
+        "optionShift" : "Î",
+        "plain" : "d",
+        "shift" : "D",
+        "shiftCaps" : "D"
+      },
+      "3" : {
+        "caps" : "F",
+        "option" : "ƒ",
+        "optionShift" : "Ï",
+        "plain" : "f",
+        "shift" : "F",
+        "shiftCaps" : "F"
+      },
+      "4" : {
+        "caps" : "H",
+        "option" : "˙",
+        "optionShift" : "Ó",
+        "plain" : "h",
+        "shift" : "H",
+        "shiftCaps" : "H"
+      },
+      "5" : {
+        "caps" : "G",
+        "option" : "©",
+        "optionShift" : "˝",
+        "plain" : "g",
+        "shift" : "G",
+        "shiftCaps" : "G"
+      },
+      "6" : {
+        "caps" : "Z",
+        "option" : "Ω",
+        "optionShift" : "¸",
+        "plain" : "z",
+        "shift" : "Z",
+        "shiftCaps" : "Z"
+      },
+      "7" : {
+        "caps" : "X",
+        "option" : "≈",
+        "optionShift" : "˛",
+        "plain" : "x",
+        "shift" : "X",
+        "shiftCaps" : "X"
+      },
+      "8" : {
+        "caps" : "C",
+        "option" : "ç",
+        "optionShift" : "Ç",
+        "plain" : "c",
+        "shift" : "C",
+        "shiftCaps" : "C"
+      },
+      "9" : {
+        "caps" : "V",
+        "option" : "√",
+        "optionShift" : "◊",
+        "plain" : "v",
+        "shift" : "V",
+        "shiftCaps" : "V"
+      },
+      "10" : {
+        "caps" : "§",
+        "option" : "§",
+        "optionShift" : "±",
+        "plain" : "§",
+        "shift" : "±",
+        "shiftCaps" : "±"
+      },
+      "11" : {
+        "caps" : "B",
+        "option" : "∫",
+        "optionShift" : "ı",
+        "plain" : "b",
+        "shift" : "B",
+        "shiftCaps" : "B"
+      },
+      "12" : {
+        "caps" : "Q",
+        "option" : "œ",
+        "optionShift" : "Œ",
+        "plain" : "q",
+        "shift" : "Q",
+        "shiftCaps" : "Q"
+      },
+      "13" : {
+        "caps" : "W",
+        "option" : "∑",
+        "optionShift" : "„",
+        "plain" : "w",
+        "shift" : "W",
+        "shiftCaps" : "W"
+      },
+      "14" : {
+        "caps" : "E",
+        "optionShift" : "´",
+        "plain" : "e",
+        "shift" : "E",
+        "shiftCaps" : "E"
+      },
+      "15" : {
+        "caps" : "R",
+        "option" : "®",
+        "optionShift" : "‰",
+        "plain" : "r",
+        "shift" : "R",
+        "shiftCaps" : "R"
+      },
+      "16" : {
+        "caps" : "Y",
+        "option" : "¥",
+        "optionShift" : "Á",
+        "plain" : "y",
+        "shift" : "Y",
+        "shiftCaps" : "Y"
+      },
+      "17" : {
+        "caps" : "T",
+        "option" : "†",
+        "optionShift" : "ˇ",
+        "plain" : "t",
+        "shift" : "T",
+        "shiftCaps" : "T"
+      },
+      "18" : {
+        "caps" : "1",
+        "option" : "¡",
+        "optionShift" : "⁄",
+        "plain" : "1",
+        "shift" : "!",
+        "shiftCaps" : "!"
+      },
+      "19" : {
+        "caps" : "2",
+        "option" : "™",
+        "optionShift" : "€",
+        "plain" : "2",
+        "shift" : "@",
+        "shiftCaps" : "@"
+      },
+      "20" : {
+        "caps" : "3",
+        "option" : "£",
+        "optionShift" : "‹",
+        "plain" : "3",
+        "shift" : "#",
+        "shiftCaps" : "#"
+      },
+      "21" : {
+        "caps" : "4",
+        "option" : "¢",
+        "optionShift" : "›",
+        "plain" : "4",
+        "shift" : "$",
+        "shiftCaps" : "$"
+      },
+      "22" : {
+        "caps" : "6",
+        "option" : "§",
+        "optionShift" : "ﬂ",
+        "plain" : "6",
+        "shift" : "^",
+        "shiftCaps" : "^"
+      },
+      "23" : {
+        "caps" : "5",
+        "option" : "∞",
+        "optionShift" : "ﬁ",
+        "plain" : "5",
+        "shift" : "%",
+        "shiftCaps" : "%"
+      },
+      "24" : {
+        "caps" : "=",
+        "option" : "≠",
+        "optionShift" : "±",
+        "plain" : "=",
+        "shift" : "+",
+        "shiftCaps" : "+"
+      },
+      "25" : {
+        "caps" : "9",
+        "option" : "ª",
+        "optionShift" : "·",
+        "plain" : "9",
+        "shift" : "(",
+        "shiftCaps" : "("
+      },
+      "26" : {
+        "caps" : "7",
+        "option" : "¶",
+        "optionShift" : "‡",
+        "plain" : "7",
+        "shift" : "&",
+        "shiftCaps" : "&"
+      },
+      "27" : {
+        "caps" : "-",
+        "option" : "–",
+        "optionShift" : "—",
+        "plain" : "-",
+        "shift" : "_",
+        "shiftCaps" : "_"
+      },
+      "28" : {
+        "caps" : "8",
+        "option" : "•",
+        "optionShift" : "°",
+        "plain" : "8",
+        "shift" : "*",
+        "shiftCaps" : "*"
+      },
+      "29" : {
+        "caps" : "0",
+        "option" : "º",
+        "optionShift" : "‚",
+        "plain" : "0",
+        "shift" : ")",
+        "shiftCaps" : ")"
+      },
+      "30" : {
+        "caps" : "]",
+        "option" : "‘",
+        "optionShift" : "’",
+        "plain" : "]",
+        "shift" : "}",
+        "shiftCaps" : "}"
+      },
+      "31" : {
+        "caps" : "O",
+        "option" : "ø",
+        "optionShift" : "Ø",
+        "plain" : "o",
+        "shift" : "O",
+        "shiftCaps" : "O"
+      },
+      "32" : {
+        "caps" : "U",
+        "optionShift" : "¨",
+        "plain" : "u",
+        "shift" : "U",
+        "shiftCaps" : "U"
+      },
+      "33" : {
+        "caps" : "[",
+        "option" : "“",
+        "optionShift" : "”",
+        "plain" : "[",
+        "shift" : "{",
+        "shiftCaps" : "{"
+      },
+      "34" : {
+        "caps" : "I",
+        "optionShift" : "ˆ",
+        "plain" : "i",
+        "shift" : "I",
+        "shiftCaps" : "I"
+      },
+      "35" : {
+        "caps" : "P",
+        "option" : "π",
+        "optionShift" : "∏",
+        "plain" : "p",
+        "shift" : "P",
+        "shiftCaps" : "P"
+      },
+      "37" : {
+        "caps" : "L",
+        "option" : "¬",
+        "optionShift" : "Ò",
+        "plain" : "l",
+        "shift" : "L",
+        "shiftCaps" : "L"
+      },
+      "38" : {
+        "caps" : "J",
+        "option" : "∆",
+        "optionShift" : "Ô",
+        "plain" : "j",
+        "shift" : "J",
+        "shiftCaps" : "J"
+      },
+      "39" : {
+        "caps" : "'",
+        "option" : "æ",
+        "optionShift" : "Æ",
+        "plain" : "'",
+        "shift" : "\"",
+        "shiftCaps" : "\""
+      },
+      "40" : {
+        "caps" : "K",
+        "option" : "˚",
+        "optionShift" : "",
+        "plain" : "k",
+        "shift" : "K",
+        "shiftCaps" : "K"
+      },
+      "41" : {
+        "caps" : ";",
+        "option" : "…",
+        "optionShift" : "Ú",
+        "plain" : ";",
+        "shift" : ":",
+        "shiftCaps" : ":"
+      },
+      "42" : {
+        "caps" : "\\",
+        "option" : "«",
+        "optionShift" : "»",
+        "plain" : "\\",
+        "shift" : "|",
+        "shiftCaps" : "|"
+      },
+      "43" : {
+        "caps" : ",",
+        "option" : "≤",
+        "optionShift" : "¯",
+        "plain" : ",",
+        "shift" : "<",
+        "shiftCaps" : "<"
+      },
+      "44" : {
+        "caps" : "\/",
+        "option" : "÷",
+        "optionShift" : "¿",
+        "plain" : "\/",
+        "shift" : "?",
+        "shiftCaps" : "?"
+      },
+      "45" : {
+        "caps" : "N",
+        "optionShift" : "˜",
+        "plain" : "n",
+        "shift" : "N",
+        "shiftCaps" : "N"
+      },
+      "46" : {
+        "caps" : "M",
+        "option" : "µ",
+        "optionShift" : "Â",
+        "plain" : "m",
+        "shift" : "M",
+        "shiftCaps" : "M"
+      },
+      "47" : {
+        "caps" : ".",
+        "option" : "≥",
+        "optionShift" : "˘",
+        "plain" : ".",
+        "shift" : ">",
+        "shiftCaps" : ">"
+      },
+      "50" : {
+        "caps" : "`",
+        "optionShift" : "`",
+        "plain" : "`",
+        "shift" : "~",
+        "shiftCaps" : "~"
+      }
+    },
+    "languages" : [
+      "en",
+      "af",
+      "asa",
+      "bem",
+      "bez",
+      "ca",
+      "ceb",
+      "cgg",
+      "co",
+      "da",
+      "dav",
+      "de",
+      "es",
+      "eu",
+      "fil",
+      "fr",
+      "fur",
+      "ga",
+      "gd",
+      "gl",
+      "gsw",
+      "guz",
+      "gv",
+      "hi_Latn",
+      "ht",
+      "ia",
+      "id",
+      "ie",
+      "io",
+      "isc",
+      "it",
+      "jbo",
+      "jmc",
+      "jv",
+      "kaj",
+      "kde",
+      "kea",
+      "kl",
+      "kln",
+      "ksb",
+      "kw",
+      "lb",
+      "lij",
+      "lmo",
+      "luo",
+      "luy",
+      "mfe",
+      "mgh",
+      "ms",
+      "nb",
+      "nd",
+      "nds",
+      "nl",
+      "nn",
+      "no",
+      "nr",
+      "nyn",
+      "oc",
+      "om",
+      "pms",
+      "pqm",
+      "pt",
+      "rej",
+      "rm",
+      "rn",
+      "rof",
+      "rw",
+      "rwk",
+      "saq",
+      "sbp",
+      "sc",
+      "seh",
+      "sg",
+      "shp",
+      "sn",
+      "so",
+      "sq",
+      "ss",
+      "st",
+      "su",
+      "su_Latn",
+      "sv",
+      "sw",
+      "teo",
+      "tn",
+      "tok",
+      "trv",
+      "ts",
+      "vec",
+      "vmw",
+      "vun",
+      "wa",
+      "xh",
+      "xog",
+      "za",
+      "zu"
+    ],
+    "name" : "U.S."
+  }
+]

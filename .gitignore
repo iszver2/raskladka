@@ -1,0 +1,11 @@
+.build/
+build/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+# Заголовки SDK Apple: справочник для агентов, в репозиторий не кладём (scripts/fetch-sdk-headers.sh)
+docs/reference/sdk-headers/
+# Журналы прогонов агентов
+tools/agent/runs/
+# Архивы выпусков (scripts/release.sh)
+dist/
